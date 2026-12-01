@@ -1,6 +1,24 @@
 {
   "groups": [
     {
+      "slug": "latest",
+      "label": "Latest Work",
+      "categories": [
+        {
+          "slug": "swansea-fringe-2026",
+          "label": "Swansea Fringe 2026",
+          "count": 39,
+          "acts": [
+            {
+              "slug": "mari-purr--sessions",
+              "label": "Mari Purr @ Sessions",
+              "count": 39
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "music",
       "label": "Music",
       "categories": [
@@ -70,6 +88,396 @@
     }
   ],
   "images": [
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (1).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (1).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (10).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (10).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (11).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (11).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (12).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (12).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (13).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (13).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (14).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (14).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (15).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (15).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (16).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (16).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (17).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (17).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (18).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (18).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (19).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (19).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (2).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (2).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (20).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (20).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (21).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (21).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (22).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (22).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (23).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (23).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (24).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (24).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (25).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (25).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (26).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (26).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (27).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (27).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (28).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (28).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (29).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (29).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (3).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (3).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (30).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (30).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (31).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (31).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (32).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (32).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (33).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (33).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (34).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (34).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (35).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (35).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (36).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (36).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (37).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (37).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (38).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (38).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (39).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (39).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (4).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (4).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (5).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (5).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (6).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (6).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (7).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (7).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (8).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (8).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (9).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (9).jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
     {
       "src": "images/music/In It Together 2026/Joel Corry/Joel Corry (1).jpg",
       "thumb": "thumbs/music/In It Together 2026/Joel Corry/Joel Corry (1).jpg",
