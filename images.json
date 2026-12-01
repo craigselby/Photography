@@ -7,8 +7,13 @@
         {
           "slug": "swansea-fringe-2026",
           "label": "Swansea Fringe 2026",
-          "count": 46,
+          "count": 56,
           "acts": [
+            {
+              "slug": "chris-stringer--sessions",
+              "label": "Chris Stringer @ Sessions",
+              "count": 10
+            },
             {
               "slug": "mari-purr--sessions",
               "label": "Mari Purr @ Sessions",
@@ -93,6 +98,106 @@
     }
   ],
   "images": [
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (1).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (1).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (10).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (10).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (2).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (2).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (3).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (3).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (4).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (4).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (5).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (5).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (6).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (6).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (7).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (7).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (8).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (8).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (9).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Chris Stringer @ Sessions/Chris Stringer (9).jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe-2026",
+      "group": "latest",
+      "categoryLabel": "Swansea Fringe 2026",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
     {
       "src": "images/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (1).jpg",
       "thumb": "thumbs/latest/Swansea Fringe 2026/Mari Purr @ Sessions/Mari Purr (1).jpg",
@@ -484,8 +589,8 @@
       "actLabel": "Mari Purr @ Sessions"
     },
     {
-      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-1.jpg",
-      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-1.jpg",
+      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (1).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (1).jpg",
       "title": "Ronnie Kerswell OHara @ Yr Storfa",
       "category": "swansea-fringe-2026",
       "group": "latest",
@@ -494,8 +599,8 @@
       "actLabel": "Ronnie Kerswell OHara @ Yr Storfa"
     },
     {
-      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-2.jpg",
-      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-2.jpg",
+      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (2).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (2).jpg",
       "title": "Ronnie Kerswell OHara @ Yr Storfa",
       "category": "swansea-fringe-2026",
       "group": "latest",
@@ -504,8 +609,8 @@
       "actLabel": "Ronnie Kerswell OHara @ Yr Storfa"
     },
     {
-      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-3.jpg",
-      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-3.jpg",
+      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (3).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (3).jpg",
       "title": "Ronnie Kerswell OHara @ Yr Storfa",
       "category": "swansea-fringe-2026",
       "group": "latest",
@@ -514,8 +619,8 @@
       "actLabel": "Ronnie Kerswell OHara @ Yr Storfa"
     },
     {
-      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-4.jpg",
-      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-4.jpg",
+      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (4).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (4).jpg",
       "title": "Ronnie Kerswell OHara @ Yr Storfa",
       "category": "swansea-fringe-2026",
       "group": "latest",
@@ -524,8 +629,8 @@
       "actLabel": "Ronnie Kerswell OHara @ Yr Storfa"
     },
     {
-      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-5.jpg",
-      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-5.jpg",
+      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (5).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (5).jpg",
       "title": "Ronnie Kerswell OHara @ Yr Storfa",
       "category": "swansea-fringe-2026",
       "group": "latest",
@@ -534,8 +639,8 @@
       "actLabel": "Ronnie Kerswell OHara @ Yr Storfa"
     },
     {
-      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-6.jpg",
-      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-6.jpg",
+      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (6).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (6).jpg",
       "title": "Ronnie Kerswell OHara @ Yr Storfa",
       "category": "swansea-fringe-2026",
       "group": "latest",
@@ -544,8 +649,8 @@
       "actLabel": "Ronnie Kerswell OHara @ Yr Storfa"
     },
     {
-      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-7.jpg",
-      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/untitled-7.jpg",
+      "src": "images/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (7).jpg",
+      "thumb": "thumbs/latest/Swansea Fringe 2026/Ronnie Kerswell OHara @ Yr Storfa/Ronnie Kerswell O'Hara (7).jpg",
       "title": "Ronnie Kerswell OHara @ Yr Storfa",
       "category": "swansea-fringe-2026",
       "group": "latest",
