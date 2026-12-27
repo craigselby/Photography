@@ -53,6 +53,58 @@
           "label": "NostalgiaFest - SinCity",
           "count": 105,
           "acts": []
+        },
+        {
+          "slug": "swansea-fringe",
+          "label": "Swansea Fringe",
+          "count": 329,
+          "acts": [
+            {
+              "slug": "chris-stringer--sessions",
+              "label": "Chris Stringer @ Sessions",
+              "count": 10
+            },
+            {
+              "slug": "dogcollar--bunkhouse",
+              "label": "DogCollar @ Bunkhouse",
+              "count": 17
+            },
+            {
+              "slug": "hateful-dread--hanger-18",
+              "label": "Hateful Dread @ Hanger 18",
+              "count": 44
+            },
+            {
+              "slug": "heavy-on-the-ride--hanger-18",
+              "label": "Heavy on The Ride @ Hanger 18",
+              "count": 19
+            },
+            {
+              "slug": "hoolah-groove--founders",
+              "label": "Hoolah Groove @ Founders",
+              "count": 12
+            },
+            {
+              "slug": "house-of-hosts--hanger-18",
+              "label": "House of Hosts @ Hanger 18",
+              "count": 106
+            },
+            {
+              "slug": "manon--down-by-here",
+              "label": "Manon @ Down By Here",
+              "count": 17
+            },
+            {
+              "slug": "mari-purr--sessions",
+              "label": "Mari Purr @ Sessions",
+              "count": 39
+            },
+            {
+              "slug": "the-rock-project--down-by-here",
+              "label": "The Rock Project @ Down By Here",
+              "count": 65
+            }
+          ]
         }
       ]
     },
@@ -1559,6 +1611,3296 @@
       "categoryLabel": "NostalgiaFest - SinCity",
       "act": null,
       "actLabel": null
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-1.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-10.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-2.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-3.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-4.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-5.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-6.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-7.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-8.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Chris Stringer @ Sessions/Chris Stringer @ Sessions-9.jpg",
+      "title": "Chris Stringer @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "chris-stringer--sessions",
+      "actLabel": "Chris Stringer @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-1.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-10.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-11.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-11.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-12.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-12.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-13.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-13.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-14.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-14.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-15.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-15.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-16.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-16.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-17.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-17.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-2.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-3.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-4.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-5.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-6.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-7.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-8.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/DogCollar @ Bunkhouse/DogCollar @ Bunkhouse-9.jpg",
+      "title": "DogCollar @ Bunkhouse",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "dogcollar--bunkhouse",
+      "actLabel": "DogCollar @ Bunkhouse"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-1.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-10.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-11.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-11.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-12.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-12.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-13.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-13.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-14.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-14.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-15.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-15.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-16.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-16.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-17.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-17.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-18.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-18.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-19.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-19.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-2.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-20.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-20.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-21.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-21.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-22.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-22.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-23.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-23.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-24.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-24.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-25.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-25.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-26.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-26.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-27.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-27.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-28.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-28.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-29.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-29.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-3.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-30.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-30.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-31.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-31.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-32.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-32.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-33.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-33.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-34.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-34.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-35.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-35.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-36.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-36.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-37.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-37.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-38.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-38.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-39.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-39.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-4.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-40.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-40.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-41.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-41.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-42.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-42.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-43.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-43.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-44.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-44.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-5.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-6.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-7.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-8.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hateful Dread @ Hanger 18/Hateful Dread @ Hanger 18-9.jpg",
+      "title": "Hateful Dread @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hateful-dread--hanger-18",
+      "actLabel": "Hateful Dread @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-1.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-10.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-11.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-11.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-12.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-12.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-13.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-13.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-14.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-14.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-15.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-15.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-16.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-16.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-17.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-17.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-18.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-18.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-19.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-19.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-2.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-3.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-4.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-5.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-6.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-7.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-8.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Heavy on The Ride @ Hanger 18/Heavy On The Ride @ Hanger 18-9.jpg",
+      "title": "Heavy on The Ride @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "heavy-on-the-ride--hanger-18",
+      "actLabel": "Heavy on The Ride @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-1.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-10.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-11.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-11.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-12.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-12.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-2.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-3.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-4.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-5.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-6.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-7.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-8.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Hoolah Groove @ Founders/Hoola Groove @ Founders-9.jpg",
+      "title": "Hoolah Groove @ Founders",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "hoolah-groove--founders",
+      "actLabel": "Hoolah Groove @ Founders"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House Of Hosts @ Hanger 18-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House Of Hosts @ Hanger 18-2.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-1.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-10.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-100.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-100.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-101.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-101.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-102.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-102.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-103.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-103.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-104.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-104.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-105.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-105.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-106.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-106.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-11.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-11.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-12.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-12.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-13.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-13.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-14.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-14.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-15.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-15.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-16.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-16.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-17.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-17.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-18.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-18.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-19.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-19.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-20.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-20.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-21.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-21.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-22.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-22.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-23.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-23.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-24.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-24.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-25.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-25.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-26.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-26.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-27.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-27.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-28.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-28.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-29.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-29.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-3.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-30.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-30.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-31.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-31.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-32.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-32.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-33.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-33.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-34.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-34.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-35.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-35.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-36.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-36.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-37.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-37.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-38.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-38.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-39.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-39.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-4.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-40.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-40.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-41.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-41.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-42.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-42.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-43.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-43.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-44.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-44.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-45.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-45.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-46.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-46.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-47.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-47.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-48.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-48.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-49.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-49.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-5.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-50.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-50.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-51.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-51.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-52.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-52.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-53.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-53.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-54.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-54.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-55.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-55.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-56.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-56.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-57.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-57.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-58.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-58.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-59.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-59.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-6.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-60.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-60.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-61.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-61.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-62.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-62.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-63.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-63.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-64.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-64.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-65.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-65.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-66.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-66.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-67.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-67.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-68.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-68.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-69.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-69.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-7.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-70.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-70.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-71.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-71.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-72.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-72.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-73.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-73.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-74.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-74.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-75.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-75.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-76.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-76.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-77.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-77.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-78.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-78.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-79.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-79.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-8.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-80.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-80.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-81.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-81.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-82.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-82.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-83.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-83.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-84.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-84.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-85.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-85.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-86.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-86.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-87.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-87.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-88.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-88.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-89.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-89.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-9.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-90.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-90.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-91.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-91.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-92.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-92.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-93.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-93.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-94.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-94.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-95.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-95.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-96.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-96.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-97.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-97.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-98.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-98.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-99.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/House of Hosts @ Hanger 18/House of Hosts @ Hanger 18-99.jpg",
+      "title": "House of Hosts @ Hanger 18",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "house-of-hosts--hanger-18",
+      "actLabel": "House of Hosts @ Hanger 18"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-1.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-10.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-11.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-11.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-12.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-12.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-13.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-13.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-14.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-14.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-15.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-15.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-16.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-16.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-17.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-17.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-2.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-3.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-4.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-5.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-6.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-7.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-8.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Manon @ Down By Here/Manon @ Down By Here-9.jpg",
+      "title": "Manon @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "manon--down-by-here",
+      "actLabel": "Manon @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-1.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-10.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-11.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-11.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-12.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-12.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-13.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-13.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-14.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-14.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-15.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-15.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-16.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-16.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-17.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-17.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-18.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-18.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-19.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-19.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-2.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-20.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-20.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-21.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-21.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-22.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-22.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-23.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-23.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-24.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-24.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-25.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-25.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-26.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-26.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-27.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-27.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-28.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-28.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-29.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-29.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-3.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-30.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-30.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-31.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-31.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-32.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-32.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-33.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-33.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-34.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-34.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-35.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-35.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-36.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-36.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-37.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-37.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-38.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-38.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-39.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-39.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-4.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-5.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-6.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-7.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-8.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/Mari Purr @ Sessions/Mari Purr @ Sessions-9.jpg",
+      "title": "Mari Purr @ Sessions",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "mari-purr--sessions",
+      "actLabel": "Mari Purr @ Sessions"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-1.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-1.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-10.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-10.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-11.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-11.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-12.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-12.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-13.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-13.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-14.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-14.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-15.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-15.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-16.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-16.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-17.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-17.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-18.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-18.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-19.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-19.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-2.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-2.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-20.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-20.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-21.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-21.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-22.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-22.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-23.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-23.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-24.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-24.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-25.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-25.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-26.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-26.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-27.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-27.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-28.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-28.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-29.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-29.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-3.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-3.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-30.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-30.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-31.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-31.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-32.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-32.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-33.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-33.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-34.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-34.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-35.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-35.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-36.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-36.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-37.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-37.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-38.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-38.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-39.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-39.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-4.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-4.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-40.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-40.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-41.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-41.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-42.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-42.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-43.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-43.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-44.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-44.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-45.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-45.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-46.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-46.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-47.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-47.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-48.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-48.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-49.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-49.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-5.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-5.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-50.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-50.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-51.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-51.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-52.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-52.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-53.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-53.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-54.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-54.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-55.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-55.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-56.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-56.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-57.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-57.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-58.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-58.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-59.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-59.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-6.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-6.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-60.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-60.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-61.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-61.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-62.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-62.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-63.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-63.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-64.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-64.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-65.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-65.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-7.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-7.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-8.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-8.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
+    },
+    {
+      "src": "images/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-9.jpg",
+      "thumb": "thumbs/music/Swansea Fringe/The Rock Project @ Down By Here/The Rock Project @ Down By Here-9.jpg",
+      "title": "The Rock Project @ Down By Here",
+      "category": "swansea-fringe",
+      "group": "music",
+      "categoryLabel": "Swansea Fringe",
+      "act": "the-rock-project--down-by-here",
+      "actLabel": "The Rock Project @ Down By Here"
     },
     {
       "src": "images/sports/FFLTech Golf/--001.jpg",
